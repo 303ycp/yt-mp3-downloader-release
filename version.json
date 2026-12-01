@@ -1,5 +1,5 @@
 {
-  "version": "2.7.4",
+  "version": "2.7.5",
   "minCoreVersion": "2.4.0",
   "releaseNotes": "更新後一鍵重啟、更新說明僅顯示未更新版本、自訂圓角下拉選單與資料夾防呆。",
   "releaseItems": [
@@ -9,7 +9,7 @@
   ],
   "recentReleases": [
     {
-      "version": "2.7.4",
+      "version": "2.7.5",
       "date": "2026/12/02",
       "groups": [
         {
