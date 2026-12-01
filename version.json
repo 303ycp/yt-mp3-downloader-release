@@ -1,7 +1,12 @@
 {
-  "version": "2.5.6",
+  "version": "2.5.7",
   "minCoreVersion": "2.4.0",
-  "releaseNotes": "本次更新：統一設定提醒燈號位置、簡化更新說明與優化啟動畫面。",
+  "releaseNotes": "偵測到新版本時，可先點擊「更新說明」查看完整更新內容。",
+  "releaseItems": [
+    "系統偵測到新版本時，左側「檢查更新」按鈕會自動切換為「更新說明」。",
+    "點擊「更新說明」即可清楚查看新版包含的所有功能與改進項目。",
+    "簡化設定視窗內的更新提示文字，閱讀更俐落。"
+  ],
   "zipUrl": "https://raw.githubusercontent.com/303ycp/yt-mp3-downloader-release/main/hot_update.zip",
   "releasesUrl": "https://github.com/303ycp/yt-mp3-downloader-release/releases/latest"
 }
