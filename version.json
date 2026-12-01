@@ -1,7 +1,7 @@
 {
-  "version": "2.5.5",
+  "version": "2.5.6",
   "minCoreVersion": "2.4.0",
-  "releaseNotes": "系統更新來源切換至公開發佈倉庫，支援一鍵輕量熱更新。",
+  "releaseNotes": "本次更新：統一設定提醒燈號位置、簡化更新說明與優化啟動畫面。",
   "zipUrl": "https://raw.githubusercontent.com/303ycp/yt-mp3-downloader-release/main/hot_update.zip",
   "releasesUrl": "https://github.com/303ycp/yt-mp3-downloader-release/releases/latest"
 }
