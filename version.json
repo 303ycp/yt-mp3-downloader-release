@@ -1,11 +1,11 @@
 {
-  "version": "2.5.7",
+  "version": "2.6.0",
   "minCoreVersion": "2.4.0",
-  "releaseNotes": "偵測到新版本時，可先點擊「更新說明」查看完整更新內容。",
+  "releaseNotes": "卡片 4 重新整理並加上各欄位即時預覽與單欄恢復預設功能。",
   "releaseItems": [
-    "系統偵測到新版本時，左側「檢查更新」按鈕會自動切換為「更新說明」。",
-    "點擊「更新說明」即可清楚查看新版包含的所有功能與改進項目。",
-    "簡化設定視窗內的更新提示文字，閱讀更俐落。"
+    "每個規則與儲存資料夾欄位都加上即時預覽與「恢復預設 (↺)」按鈕。",
+    "「分類子資料夾」移至卡片 4 與檔名規則共用變數標籤，無清單時自動帶入頻道名且可留白。",
+    "切換為影片模式時自動隱藏歌曲資訊卡片並重編卡片編號，「變數色卡」更名為「變數標籤」。"
   ],
   "zipUrl": "https://raw.githubusercontent.com/303ycp/yt-mp3-downloader-release/main/hot_update.zip",
   "releasesUrl": "https://github.com/303ycp/yt-mp3-downloader-release/releases/latest"
