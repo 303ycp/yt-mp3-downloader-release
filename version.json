@@ -1,5 +1,5 @@
 {
-  "version": "2.5.2",
+  "version": "2.5.3",
   "minCoreVersion": "2.4.0",
   "releaseNotes": "系統更新來源切換至公開發佈倉庫，支援一鍵輕量熱更新。",
   "zipUrl": "https://raw.githubusercontent.com/303ycp/yt-mp3-downloader-release/main/hot_update.zip",
