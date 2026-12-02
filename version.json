@@ -1,14 +1,14 @@
 {
-  "version": "2.9.0",
-  "minCoreVersion": "2.4.0",
-  "releaseNotes": "啟動偵測新版主動跳窗提醒「前往更新」，並修正桌面版啟動閃退。",
+  "version": "2.9.1",
+  "minCoreVersion": "2.9.1",
+  "releaseNotes": "啟動畫面歡迎詞穩定顯示滿 1 秒，並啟用完整安裝包雲端下載引導。",
   "releaseItems": [
-    "啟動軟體偵測到新版本時主動跳窗提醒，可一鍵「前往更新」或「稍後提醒」。",
-    "啟動畫面動態讀取實際版本號，並徹底解決桌面版啟動後自動關閉問題。"
+    "桌面啟動畫面歡迎詞固定顯示至少 1 秒後再接續進度文字。",
+    "底層更新時自動引導前往 Google Drive 雲端資料夾下載完整新版。"
   ],
   "recentReleases": [
     {
-      "version": "2.9.0",
+      "version": "2.9.1",
       "date": "2026/12/03",
       "groups": [
         {
@@ -16,7 +16,8 @@
           "label": "新增功能",
           "items": [
             "啟動軟體偵測到新版本時主動跳窗提醒，可一鍵「前往更新」或「稍後提醒」。",
-            "桌面啟動畫面改為動態讀取實際版本號，線上熱更新後內外版本自動同步。"
+            "桌面啟動畫面改為動態讀取實際版本號，並保證歡迎提示至少顯示 1 秒後再依序切換進度。",
+            "底層更新時自動提示下載完整安裝包，並引導前往雲端下載資料夾。"
           ]
         },
         {
@@ -82,5 +83,5 @@
     }
   ],
   "zipUrl": "https://raw.githubusercontent.com/303ycp/yt-mp3-downloader-release/main/hot_update.zip",
-  "releasesUrl": "https://github.com/303ycp/yt-mp3-downloader-release/releases/latest"
+  "releasesUrl": "https://drive.google.com/drive/folders/1GrQbcggrH9LDTJzNYoMj3g6fVtqIOgd9?usp=sharing"
 }
