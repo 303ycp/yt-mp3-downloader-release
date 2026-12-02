@@ -1,20 +1,20 @@
 {
-  "version": "2.8.0",
+  "version": "2.8.1",
   "minCoreVersion": "2.4.0",
-  "releaseNotes": "桌面版新增啟動封面畫面，開啟軟體立即顯示載入狀態。",
+  "releaseNotes": "桌面版啟動畫面加入四階段即時狀態提示。",
   "releaseItems": [
-    "桌面版新增啟動封面畫面（Splash Screen），點擊開啟後立即顯示載入進度並無縫切換至主視窗。"
+    "桌面版啟動畫面加入四階段即時載入提示，更清楚呈現啟動進度。"
   ],
   "recentReleases": [
     {
-      "version": "2.8.0",
+      "version": "2.8.1",
       "date": "2026/12/02",
       "groups": [
         {
           "type": "feature",
           "label": "新增功能",
           "items": [
-            "桌面版新增啟動封面畫面（Splash Screen），點擊開啟後立即顯示載入進度並無縫切換至主視窗。"
+            "桌面版新增啟動封面畫面（Splash Screen），並依真實進度顯示四階段載入狀態提示。"
           ]
         }
       ]
