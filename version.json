@@ -1,11 +1,24 @@
 {
-  "version": "3.3.9",
+  "version": "3.3.10",
   "minCoreVersion": "3.0.0",
-  "releaseNotes": "修正 yt-dlp 核心引擎更新後因版號前導零格式差異（2026.12.06 vs 2026.12.6）仍重複跳出更新提示的問題。",
+  "releaseNotes": "補齊版本更新紀錄與產品規格書（README.md），完整收錄 v3.3 字稿模式與防呆細節。",
   "releaseItems": [
-    "修正 yt-dlp 版號比對改用數值化判斷，解決前導零差異造成的重複更新提醒。"
+    "補齊版本更新紀錄彈窗與規格書（README.md）中之 v3.3 字稿模式功能與修正紀錄。"
   ],
   "recentReleases": [
+    {
+      "version": "3.3.10",
+      "date": "2026/12/07",
+      "groups": [
+        {
+          "type": "ui",
+          "label": "介面優化",
+          "items": [
+            "補齊更新紀錄彈窗與產品規格書（README.md）之 v3.3 字稿模式與問題修正摘要。"
+          ]
+        }
+      ]
+    },
     {
       "version": "3.3.9",
       "date": "2026/12/07",
