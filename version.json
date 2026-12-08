@@ -1,11 +1,24 @@
 {
-  "version": "3.3.10",
-  "minCoreVersion": "3.0.0",
-  "releaseNotes": "補齊版本更新紀錄與產品規格書（README.md），完整收錄 v3.3 字稿模式與防呆細節。",
+  "version": "3.4.0",
+  "minCoreVersion": "3.4.0",
+  "releaseNotes": "修正免安裝版於含中文路徑資料夾啟動時載入 Python.Runtime.dll 失敗的問題，並支援關閉後自動清理暫存。",
   "releaseItems": [
-    "補齊版本更新紀錄彈窗與規格書（README.md）中之 v3.3 字稿模式功能與修正紀錄。"
+    "修正免安裝版或應用程式放置於含中文路徑（如中文使用者名稱桌面／下載資料夾或中文隨身碟）時無法啟動的問題。"
   ],
   "recentReleases": [
+    {
+      "version": "3.4.0",
+      "date": "2026/12/08",
+      "groups": [
+        {
+          "type": "fix",
+          "label": "問題修正",
+          "items": [
+            "修正免安裝版或應用程式放置於含中文路徑資料夾時，啟動載入 Python.Runtime.dll 失敗閃退的問題（優先使用 8.3 短路徑，備援暫存並於關閉後自動清理）。"
+          ]
+        }
+      ]
+    },
     {
       "version": "3.3.10",
       "date": "2026/12/07",
